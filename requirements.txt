@@ -29,10 +29,10 @@ packaging==26.4
     # via virtualenv
 pathspec==1.1.1
     # via mypy
-platformdirs==4.14.10
+platformdirs==4.15.1
     # via virtualenv
 pre-commit==4.7.0
-python-discovery==1.9.12
+python-discovery==1.9.14
     # via virtualenv
 pyyaml==6.0.4
     # via pre-commit
@@ -41,5 +41,5 @@ typing-extensions==4.12.2 ; python_full_version < '3.15'
     # via mypy
 typing-extensions==4.16.0 ; python_full_version >= '3.15'
     # via mypy
-virtualenv==21.17.5
+virtualenv==21.18.1
     # via pre-commit
