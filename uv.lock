@@ -392,7 +392,6 @@ dependencies = [
 [package.dev-dependencies]
 dev = [
     { name = "coverage" },
-    { name = "filelock" },
     { name = "mypy" },
     { name = "pre-commit" },
     { name = "ruff" },
@@ -404,7 +403,6 @@ requires-dist = [{ name = "mimesis", specifier = "==22.2.0" }]
 [package.metadata.requires-dev]
 dev = [
     { name = "coverage", specifier = "==7.18.0" },
-    { name = "filelock", specifier = "==4.5.3" },
     { name = "mypy", specifier = "==2.4.1" },
     { name = "pre-commit", specifier = "==4.7.0" },
     { name = "ruff", specifier = "==0.17.7" },
