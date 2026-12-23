@@ -47,6 +47,6 @@ repos:
         args: ["-o", "requirements.txt", "--no-hashes", "-q"]
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.31.4
+    rev: v2.31.6
     hooks:
       - id: pyproject-fmt
