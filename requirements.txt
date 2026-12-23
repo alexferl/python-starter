@@ -8,7 +8,7 @@ cfgv==3.5.0
 coverage==7.18.0
 distlib==0.4.5
     # via virtualenv
-filelock==4.5.3
+filelock==4.7.0
     # via
     #   python-discovery
     #   virtualenv
@@ -16,9 +16,9 @@ identify==2.6.20
     # via pre-commit
 librt==0.17.0 ; platform_python_implementation != 'PyPy'
     # via mypy
-mimesis==22.2.0
+mimesis==23.0.0
     # via python-starter
-mypy==2.4.1
+mypy==2.5.0
 mypy-extensions==1.2.0
     # via
     #   librt
@@ -29,17 +29,15 @@ packaging==26.4
     # via virtualenv
 pathspec==1.1.1
     # via mypy
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via virtualenv
 pre-commit==4.7.0
-python-discovery==1.9.14
+python-discovery==1.9.15
     # via virtualenv
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via pre-commit
-ruff==0.17.7
-typing-extensions==4.12.2 ; python_full_version < '3.15'
+ruff==0.17.8
+typing-extensions==4.16.0
     # via mypy
-typing-extensions==4.16.0 ; python_full_version >= '3.15'
-    # via mypy
-virtualenv==21.18.1
+virtualenv==21.19.0
     # via pre-commit
