@@ -37,9 +37,7 @@ python-discovery==1.9.15
 pyyaml==6.0.5
     # via pre-commit
 ruff==0.17.8
-typing-extensions==4.12.2 ; python_full_version < '3.15'
-    # via mypy
-typing-extensions==4.16.0 ; python_full_version >= '3.15'
+typing-extensions==4.16.0
     # via mypy
 virtualenv==21.19.0
     # via pre-commit
