@@ -5,7 +5,7 @@ ast-serialize==0.13.1
     # via mypy
 cfgv==3.5.0
     # via pre-commit
-coverage==7.18.0
+coverage==7.18.1
 distlib==0.4.5
     # via virtualenv
 filelock==4.7.0
@@ -32,7 +32,7 @@ pathspec==1.1.1
 platformdirs==4.16.0
     # via virtualenv
 pre-commit==4.7.0
-python-discovery==1.9.15
+python-discovery==1.9.16
     # via virtualenv
 pyyaml==6.0.5
     # via pre-commit
